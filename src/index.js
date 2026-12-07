@@ -1,4 +1,4 @@
-const { register, listen } = require('push-receiver-v2');
+const { register, listen } = require('./vendor/push-receiver');
 const { ipcMain } = require('electron');
 const Store = require('electron-store');
 const {
